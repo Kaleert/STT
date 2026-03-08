@@ -1,0 +1,46 @@
+# Build outputs
+/build/
+/out/
+
+# Gradle
+/.gradle/
+/.gradle*
+
+# Generated jars and classes
+*.jar
+*.war
+*.ear
+*.class
+
+# IDEs and editors
+/.idea/
+.vscode/
+*.iml
+.project
+.classpath
+.settings/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+*~
+
+# macOS
+.DS_Store
+
+# Maven/Gradle build dirs
+/target/
+
+# Eclipse
+/bin/
+
+# System files
+Thumbs.db
+
+# Local environment / secrets
+.env
+local.properties
+
+# Node
+/node_modules/
